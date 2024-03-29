@@ -1,14 +1,15 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
+import { GetNewsData } from "./service/news.service";
 
 const App = () => {
+  const [fetch, setFetch] = useState(null);
   useEffect(() => {
     (async () => {
-      const res = await fetch("http://localhost:9000/news");
-      const data = await res.json();
-      console.log(data);
+      const data = await GetNewsData("news");
+      setFetch(data);
     })();
   }, []);
-  return <div>App</div>;
+  return <div>{fetch && <>{JSON.stringify(fetch)}</>}</div>;
 };
 
 export default App;
