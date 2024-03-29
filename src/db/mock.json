@@ -1,0 +1,37 @@
+{
+    "news": [
+        {
+            "id" : "1",
+          "title": "Scientists Make Breakthrough in Cancer Research",
+          "source": "New York Times",
+          "date": "2024-03-28",
+          "description": "Researchers have discovered a promising new treatment for pancreatic cancer, showing significant improvement in patient survival rates during clinical trials.",
+          "link": "https://www.nytimes.com/article/cancer-research-breakthrough"
+        },
+        {
+            "id" : "2",
+          "title": "Global Leaders Gather for Climate Summit",
+          "source": "BBC News",
+          "date": "2024-03-27",
+          "description": "Representatives from over 100 countries convene in Paris to discuss urgent measures to combat climate change and reduce carbon emissions.",
+          "link": "https://www.bbc.com/news/climate-summit"
+        },
+        {
+            "id" : "3",
+          "title": "Tech Giants Face Antitrust Scrutiny",
+          "source": "Reuters",
+          "date": "2024-03-26",
+          "description": "Government regulators announce investigations into several major technology companies amid concerns over monopolistic practices and market competition.",
+          "link": "https://www.reuters.com/article/antitrust-tech-giants"
+        },
+        {
+            "id" : "4",
+          "title": "SpaceX Launches Mission to Mars",
+          "source": "CNN",
+          "date": "2024-03-25",
+          "description": "SpaceX successfully launches its latest spacecraft carrying supplies and equipment for a manned mission to Mars, marking a significant milestone in space exploration.",
+          "link": "https://www.cnn.com/spacex-mars-mission"
+        }
+      ]
+      
+}
